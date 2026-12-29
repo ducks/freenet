@@ -31,8 +31,8 @@ and berkeley-mono-regular.woff2. The build requires these files. If a font
 request fails, display text falls back to Impact or sans-serif, body text to
 Arial or sans-serif, and technical text to monospace.
 
-Keep the kit and generated dist/ tree out of version control. Before public
-distribution, verify domain coverage and any required notices for all three fonts.
+Keep the kit and generated dist/ tree out of version control. The owner confirmed coverage for freenet.getmoist.dev. The Atkinson notice
+is included in assets/Atkinson-OFL.txt.
 
 ## Browser checks
 
@@ -68,9 +68,13 @@ original PNGs and reference renders outside the site.
 
 ## GitHub Pages
 
-Pushes to main publish the system font build to https://freenet.getmoist.dev/.
-The workflow uploads only public/. It does not require the private kit.
-To preview this build, run the following commands.
+Pushes to main publish dist/ to https://freenet.getmoist.dev/.
+The workflow decodes the three base64 WOFF2 Actions secrets
+VAULT_ALARM_WOFF2, ATKINSON_HYPERLEGIBLE_WOFF2 and BERKELEY_MONO_WOFF2
+into private-fonts/ on the runner. Only the generated site is uploaded.
+The browser downloads each font from the site. The files stay out of Git.
+
+For a local preview without the kit, use the system font build.
 
 ```sh
 SYSTEM_FONTS=1 python3 build.py

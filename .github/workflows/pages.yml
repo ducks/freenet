@@ -25,11 +25,21 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - run: SYSTEM_FONTS=1 python3 build.py
+      - name: Provision webfonts
+        env:
+          VAULT: ${{ secrets.VAULT_ALARM_WOFF2 }}
+          ATKINSON: ${{ secrets.ATKINSON_HYPERLEGIBLE_WOFF2 }}
+          BERKELEY: ${{ secrets.BERKELEY_MONO_WOFF2 }}
+        run: |
+          mkdir private-fonts
+          printf '%s' "${VAULT:?}" | base64 -d > private-fonts/vault-alarm-regular.woff2
+          printf '%s' "${ATKINSON:?}" | base64 -d > private-fonts/atkinson-hyperlegible-regular.woff2
+          printf '%s' "${BERKELEY:?}" | base64 -d > private-fonts/berkeley-mono-regular.woff2
+      - run: FONT_DIR=private-fonts python3 build.py
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v4
         with:
-          path: public
+          path: dist
           retention-days: 1
       - uses: actions/deploy-pages@v4
         id: deployment
