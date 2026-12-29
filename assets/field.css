@@ -1,0 +1,435 @@
+:root {
+  --ink: #282828;
+  --page: #fbf1c7;
+  --accent: #af3a03;
+  --bill: #ed4a18;
+}
+:root.dark {
+  --ink: #ebdbb2;
+  --page: #282828;
+  --accent: #fe8019;
+  --bill: #fe8019;
+  color-scheme: dark;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  background: var(--page);
+  color: var(--ink);
+  width: 90%;
+  max-width: 1620px;
+  margin: 0 auto;
+  font:
+    18px "Atkinson Hyperlegible",
+    Arial,
+    sans-serif;
+}
+header,
+nav,
+.brand,
+.intro,
+.index,
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+header {
+  height: 88px;
+  border-bottom: 2px solid;
+}
+.brand {
+  gap: 14px;
+  font:
+    40px "Vault Alarm",
+    Impact,
+    sans-serif;
+}
+.brand svg {
+  width: 72px;
+}
+nav {
+  gap: 38px;
+  font:
+    22px "Vault Alarm",
+    Impact,
+    sans-serif;
+}
+button,
+a {
+  color: inherit;
+  background: none;
+  border: none;
+  text-decoration: none;
+  padding: 0;
+  cursor: pointer;
+}
+button {
+  font: inherit;
+}
+button:hover,
+a:hover,
+[aria-pressed="true"] {
+  color: var(--accent);
+}
+button:focus-visible,
+a:focus-visible {
+  outline: 4px solid var(--bill);
+  outline-offset: 3px;
+}
+.intro {
+  padding: 34px 0 30px;
+  align-items: flex-end;
+}
+h1 {
+  font:
+    88px/0.95 "Vault Alarm",
+    Impact,
+    sans-serif;
+  margin: 0;
+}
+span {
+  color: var(--accent);
+}
+p {
+  margin: 0 0 4px;
+  font:
+    23px/1.24 "Atkinson Hyperlegible",
+    Arial,
+    sans-serif;
+  max-width: 416px;
+}
+.map {
+  position: relative;
+}
+.map img {
+  width: 100%;
+  display: block;
+}
+.pin {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  background: var(--page);
+  font:
+    21px "Vault Alarm",
+    Impact,
+    sans-serif;
+  padding: 6px 12px;
+  border: 2px solid var(--ink);
+  white-space: nowrap;
+  box-shadow: 3px 3px 0 #201e19;
+}
+.pin:after {
+  content: "";
+  position: absolute;
+  left: calc(50% - 7px);
+  bottom: -9px;
+  width: 12px;
+  height: 12px;
+  background: var(--page);
+  border: solid var(--ink);
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+.pin span {
+  font:
+    16px "Berkeley Mono",
+    monospace;
+  vertical-align: 2px;
+  margin-right: 8px;
+}
+.pin:hover {
+  z-index: 3;
+}
+.index {
+  align-items: stretch;
+  margin-top: 20px;
+  border-block: 2px solid;
+  padding: 22px 0;
+}
+.index a {
+  flex: 1;
+  padding: 0 18px;
+  border-left: 1px solid;
+}
+.index a:first-child {
+  border: none;
+  padding-left: 0;
+}
+.index a:last-child {
+  padding-right: 0;
+}
+h2 {
+  font:
+    28px "Vault Alarm",
+    Impact,
+    sans-serif;
+  margin: 0 0 7px;
+}
+h2 span {
+  font:
+    17px "Berkeley Mono",
+    monospace;
+  vertical-align: 3px;
+}
+footer {
+  font:
+    14px "Berkeley Mono",
+    monospace;
+  padding: 20px 0 38px;
+}
+nav svg {
+  display: block;
+}
+[hidden] {
+  display: none !important;
+}
+@media (max-width: 1200px) {
+  h1 {
+    font-size: 62px;
+  }
+  .intro p {
+    font-size: 19px;
+    max-width: 319px;
+  }
+  h2 {
+    font-size: 22px;
+  }
+  .index a {
+    padding: 0 9px;
+  }
+  .pin {
+    font-size: 17px;
+  }
+}
+@media (max-width: 950px) {
+  .intro,
+  header {
+    align-items: start;
+    flex-direction: column;
+    gap: 14px;
+    height: auto;
+    padding: 20px 0;
+  }
+  nav {
+    width: 100%;
+    gap: 12px;
+    font-size: 18px;
+  }
+  .intro p {
+    max-width: none;
+  }
+  .index {
+    display: block;
+    padding: 0;
+  }
+  .index a {
+    display: block;
+    border: none;
+    border-bottom: 1px solid;
+    padding: 14px 0;
+  }
+  .pin {
+    font: 0/0 a;
+    padding: 4px 6px;
+  }
+  .pin span {
+    margin: 0;
+    font-size: 13px;
+    vertical-align: middle;
+  }
+  .pin:after {
+    display: none;
+  }
+  h1 {
+    font-size: 48px;
+  }
+  footer {
+    font-size: 11px;
+  }
+  .brand {
+    font-size: 32px;
+  }
+}
+
+body {
+  font-synthesis: none;
+}
+nav a,
+nav button {
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+}
+a:active,
+button:active,
+[aria-current="page"] {
+  color: var(--accent);
+}
+.map {
+  aspect-ratio: 1942/809;
+  background: url(day.webp) center/contain no-repeat;
+}
+.dark .map {
+  background-image: url(night.webp);
+}
+.duck {
+  position: absolute;
+  left: 51%;
+  top: 80%;
+  transform: translate(-50%, -50%);
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 44px;
+}
+.duck img {
+  width: 38px;
+}
+.duck button:focus-visible,
+.pin:focus-visible {
+  outline: 3px solid #fbf1c7;
+  box-shadow: 0 0 0 6px #282828;
+}
+.duck output {
+  position: absolute;
+  bottom: 100%;
+  font:
+    15px "Berkeley Mono",
+    monospace;
+  padding: 6px 10px;
+  background: var(--page);
+  color: var(--ink);
+  border: 2px solid;
+}
+.catalog .index {
+  display: block;
+  border-bottom: 0;
+}
+.catalog .index a {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 22px 0;
+  border: 0;
+  border-bottom: 1px solid;
+}
+.catalog h2 {
+  margin: 0;
+}
+.catalog a:after {
+  content: "→";
+  margin-left: auto;
+  font-size: 26px;
+}
+@media (max-width: 1100px) {
+  .duck img {
+    width: 26px;
+  }
+}
+@media (max-width: 950px) {
+  .pin {
+    font-size: 0;
+  }
+  .pin:before {
+    content: "";
+    position: absolute;
+    width: 44px;
+    height: 44px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+  .catalog .index a {
+    display: block;
+  }
+  .catalog a:after {
+    content: none;
+  }
+}
+@media (max-width: 530px) {
+  .duck img {
+    width: 20px;
+  }
+  .brand {
+    font-size: 26px;
+  }
+  .brand svg {
+    width: 56px;
+  }
+  footer {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+  nav {
+    font-size: 16px;
+  }
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-manual]) {
+    --ink: #ebdbb2;
+    --page: #282828;
+    --accent: #fe8019;
+    --bill: #fe8019;
+    color-scheme: dark;
+  }
+  :root:not([data-manual]) .map {
+    background-image: url(night.webp);
+  }
+}
+.duck button {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.duck output {
+  pointer-events: none;
+}
+#theme {
+  width: 44px;
+  justify-content: end;
+  margin-left: -16px;
+}
+
+@media (max-width: 950px) {
+  #theme {
+    margin-left: 0;
+  }
+  .index a:last-child {
+    border-bottom: 0;
+  }
+}
+@media (max-width: 500px) {
+  .pin:before {
+    height: 32px;
+  }
+  h1 {
+    font-size: 38px;
+  }
+}
+@media (max-width: 365px) {
+  .pin:before {
+    height: 26px;
+  }
+  h1 {
+    font-size: 32px;
+  }
+  .brand {
+    font-size: 22px;
+    gap: 8px;
+  }
+}
+@media (max-width: 319px) {
+  .pin {
+    display: none;
+  }
+  nav,
+  .brand {
+    flex-wrap: wrap;
+  }
+  body {
+    overflow-wrap: anywhere;
+  }
+}

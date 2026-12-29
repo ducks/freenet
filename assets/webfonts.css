@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Vault Alarm";
+  font-display: swap;
+  src: url(/fonts/vault-alarm-regular.woff2);
+}
+@font-face {
+  font-family: "Atkinson Hyperlegible";
+  font-display: swap;
+  src: url(/fonts/atkinson-hyperlegible-regular.woff2);
+}
+@font-face {
+  font-family: "Berkeley Mono";
+  font-display: swap;
+  src: url(/fonts/berkeley-mono-regular.woff2);
+}

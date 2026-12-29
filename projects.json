@@ -1,0 +1,42 @@
+[
+  {
+    "number": "01",
+    "name": "Berth",
+    "description": "Run Freenet apps locally",
+    "x": 84,
+    "y": 83,
+    "url": "https://berth.getmoist.dev/"
+  },
+  {
+    "number": "02",
+    "name": "Tributary",
+    "description": "Chat on River in your terminal",
+    "x": 49,
+    "y": 34,
+    "url": "https://tributary.getmoist.dev/"
+  },
+  {
+    "number": "03",
+    "name": "Yhteys",
+    "description": "Publish independent sites",
+    "x": 19,
+    "y": 16,
+    "url": "https://yhteys.getmoist.dev/"
+  },
+  {
+    "number": "04",
+    "name": "Everyware",
+    "description": "Explore managed nodes",
+    "x": 72,
+    "y": 18,
+    "url": "https://everyware.getmoist.dev/"
+  },
+  {
+    "number": "05",
+    "name": "Majakka",
+    "description": "Find sites and save names",
+    "x": 13,
+    "y": 40,
+    "url": "https://majakka.getmoist.dev/"
+  }
+]

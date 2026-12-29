@@ -1,0 +1,11 @@
+.brand, nav, .pin, h1, h2 {
+  font-family: Impact, "Arial Narrow", Arial, sans-serif;
+  font-weight: 900;
+}
+h1 { letter-spacing: -0.045em; }
+@media (min-width: 1201px) and (max-width: 1400px) {
+  h1 { font-size: 72px; }
+}
+@media (max-width: 365px) {
+  .brand { font-size: 20px; }
+}

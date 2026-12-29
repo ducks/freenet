@@ -1,0 +1,8 @@
+dist/
+private-fonts/
+FieldGuide/
+*.zip
+node_modules/
+screenshots/
+__pycache__/
+public/
